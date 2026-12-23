@@ -14,6 +14,9 @@ function home() {
   const fertig = verf.filter(t => done(t.id)).length;
   const emp = empfohlen();
   const fact = (n, d) => h('div', { class: 'fact' }, h('span', { class: 'n' }, n), h('span', { class: 'd' }, d));
+  /* Hinweis für das iPad; in der Web-App selbst und in eingebetteten Fenstern (z. B. Teams) entfällt er. */
+  if (!navigator.standalone && !matchMedia('(display-mode: standalone)').matches && window.self === window.top)
+    app.append(h('p', { class: 'ipadtipp' }, h('strong', null, 'Am iPad als App: '), 'In Safari auf das Teilen-Symbol tippen und „Zum Home-Bildschirm“ wählen. Am besten gleich am Anfang, denn die App speichert deinen Lernstand getrennt von Safari.'));
   app.append(h('section', { class: 'hero' }, h('div', { class: 'hero-grid' },
     h('div', null,
       h('p', { class: 'eyebrow' }, 'Italienisch · Oberstufe · 1. Lernjahr (A1 bis A2)'),

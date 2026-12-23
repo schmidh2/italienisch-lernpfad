@@ -417,3 +417,6 @@
   .taste[disabled]{cursor:default}
   .ballon-wort{font-size:clamp(.95rem,4.8vw,2rem)}
   .ballon-teil{display:inline-block;white-space:nowrap;margin:0 .4em}
+  .ipadtipp{margin:0 0 14px;font-size:.9rem;line-height:1.45;color:var(--ink-soft)}
+  .ipadtipp strong{color:var(--ink)}
+  @media print{.ipadtipp{display:none}}

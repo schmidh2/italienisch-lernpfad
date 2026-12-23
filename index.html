@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Italienisch">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; media-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
@@ -436,6 +439,9 @@
   .taste[disabled]{cursor:default}
   .ballon-wort{font-size:clamp(.95rem,4.8vw,2rem)}
   .ballon-teil{display:inline-block;white-space:nowrap;margin:0 .4em}
+  .ipadtipp{margin:0 0 14px;font-size:.9rem;line-height:1.45;color:var(--ink-soft)}
+  .ipadtipp strong{color:var(--ink)}
+  @media print{.ipadtipp{display:none}}
 
 </style>
 </head>
@@ -3086,6 +3092,9 @@ function home() {
   const fertig = verf.filter(t => done(t.id)).length;
   const emp = empfohlen();
   const fact = (n, d) => h('div', { class: 'fact' }, h('span', { class: 'n' }, n), h('span', { class: 'd' }, d));
+  /* Hinweis für das iPad; in der Web-App selbst und in eingebetteten Fenstern (z. B. Teams) entfällt er. */
+  if (!navigator.standalone && !matchMedia('(display-mode: standalone)').matches && window.self === window.top)
+    app.append(h('p', { class: 'ipadtipp' }, h('strong', null, 'Am iPad als App: '), 'In Safari auf das Teilen-Symbol tippen und „Zum Home-Bildschirm“ wählen. Am besten gleich am Anfang, denn die App speichert deinen Lernstand getrennt von Safari.'));
   app.append(h('section', { class: 'hero' }, h('div', { class: 'hero-grid' },
     h('div', null,
       h('p', { class: 'eyebrow' }, 'Italienisch · Oberstufe · 1. Lernjahr (A1 bis A2)'),
