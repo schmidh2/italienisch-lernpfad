@@ -1059,7 +1059,7 @@ Object.assign(THEMEN.find(t => t.id === 'it0'), {
     S('Ordne die Wörter zu einer Bitte.', ['Può', 'ripetere,', 'per', 'favore?'], 'Può ripetere, per favore?', true),
     S('Ordne die Grüße nach der Tageszeit, vom Morgen bis zur Nacht.', ['Buongiorno', 'Buonasera', 'Buonanotte'], 'Buongiorno, Buonasera, Buonanotte.'),
     H('Buonasera, signora.', 'Was hörst du?', ['einen Gruß am Abend', 'einen Gruß am Morgen', 'einen Abschied vor dem Schlafen', 'einen Dank'], 0, 'buonasera = guten Abend.'),
-    H('Non ho capito.', 'Was sagt die Person?', ['Sie hat nicht verstanden.', 'Sie weiß es nicht.', 'Sie hat eine Frage.', 'Sie will gehen.'], 0, 'Non ho capito = ich habe nicht verstanden.'),
+    H('Non ho capito.', 'Was sagt die Person?', ['Sie hat nicht verstanden.', 'Sie weiß es leider nicht.', 'Sie hat eine Frage.', 'Sie will gehen.'], 0, 'Non ho capito = ich habe nicht verstanden.'),
     H('Aprite il libro, per favore.', 'Was sollt ihr tun?', ['das Buch aufschlagen', 'das Buch schließen', 'zuhören', 'schreiben'], 0, 'aprite = öffnet.'),
     D('Ciao, a domani!', ['Ciao, a domani!'], 'Tschüss, bis morgen!'),
     D('Arrivederci!', ['Arrivederci!'], 'Auf Wiedersehen. Achte auf das doppelte r.'),
@@ -1134,7 +1134,7 @@ Object.assign(THEMEN.find(t => t.id === 'it1'), {
     A('Welche Zahl ist „quattordici“?', ['14', '4', '40', '15'], 0, 'quattordici = 14.'),
     A('Was heißt „chiocciola“ in einer Mailadresse?', ['@', 'Punkt', 'Bindestrich', 'Unterstrich'], 0, 'chiocciola = Schnecke = @.'),
     A('Du fragst deine Italienischlehrerin, wie es ihr geht.', ['Come sta?', 'Come stai?', 'Come ti chiami?', 'Come si scrive?'], 0, 'Höflich: Come sta?'),
-    A('Was bedeutet „Così così“?', ['nicht besonders, so lala', 'sehr gut', 'so ist es', 'bis dann'], 0, 'così così = so lala.'),
+    A('Was bedeutet „Così così“?', ['nicht besonders, so lala', 'sehr gut, danke', 'so ist es', 'bis dann'], 0, 'così così = so lala.'),
     A('Welche Farbe ist „giallo“?', ['gelb', 'grün', 'grau', 'weiß'], 0, 'giallo = gelb (klingt wie „dschallo“).'),
     A('„Non mi piace il calcio“ heißt …', ['Ich mag Fußball nicht.', 'Ich mag Fußball.', 'Ich spiele nie Fußball.', 'Magst du Fußball?'], 0, 'non mi piace = gefällt mir nicht.'),
     A('Welche Frage passt zur Antwort „Parlo tedesco e inglese.“?', ['Che lingue parli?', 'Di che colore è?', 'Quanti anni hai?', 'Come ti chiami?'], 0, 'lingue = Sprachen.'),
@@ -1352,7 +1352,7 @@ Object.assign(THEMEN.find(t => t.id === 'it2'), {
   pool: [
     A('Du willst keine Zwiebel auf der Pizza. Was sagst du?', ['Senza cipolla, per favore.', 'Con cipolla, per favore.', 'La cipolla è mia.', 'Una cipolla, grazie.'], 0, 'senza = ohne.'),
     D('Per me una pizza ai funghi.', ['Per me una pizza ai funghi.'], 'Für mich eine Pizza mit Pilzen.'),
-    A('Wie bestellst du höflich?', ['Vorrei un cornetto, per favore.', 'Voglio cornetto!', 'Cornetto, subito.', 'Ho un cornetto.'], 0, 'vorrei = ich hätte gern.'),
+    A('Wie bestellst du höflich?', ['Vorrei un cornetto, per favore.', 'Voglio un cornetto, subito!', 'Cornetto, subito.', 'Ho un cornetto.'], 0, 'vorrei = ich hätte gern.'),
     A('Was fragt die Verkäuferin mit „Qualcos’altro?“', ['Noch etwas?', 'Wie viel?', 'Welche Sorte?', 'Wer ist als Nächstes dran?'], 0, 'qualcos’altro = noch etwas anderes.'),
     A('Du willst bezahlen. Was fragst du?', ['Quant’è?', 'Che ora è?', 'Chi è?', 'Com’è?'], 0, 'Quant’è? = Was macht das?'),
     A('Welcher Artikel passt zu „zaino“?', ['uno', 'un', 'una', 'un’'], 0, 'Vor z steht uno.'),
@@ -1457,7 +1457,7 @@ Object.assign(THEMEN.find(t => t.id === 'it3'), {
   ],
   pool: [
     A('Welcher Artikel gehört zu „studenti“?', ['gli', 'i', 'le', 'lo'], 0, 's + Konsonant, männlich Mehrzahl: gli studenti.'),
-    A('Welcher Artikel gehört zu „estate“?', ['l’ (weiblich)', 'il', 'lo', 'le'], 0, 'l’estate ist weiblich.'),
+    A('Welcher Artikel gehört zu „estate“?', ['l’ (weiblich)', 'il', 'lo', 'le (Mehrzahl)'], 0, 'l’estate ist weiblich.'),
     A('Welcher Monat kommt nach „giugno“?', ['luglio', 'maggio', 'agosto', 'gennaio'], 0, 'giugno (Juni), luglio (Juli).'),
     A('Wie sagst du „am 1. Mai“?', ['il primo maggio', 'il uno maggio', 'nel primo maggio', 'il maggio uno'], 0, 'Beim Ersten steht primo.'),
     A('Welche Form passt? „Noi ___ a Graz.“', ['abitiamo', 'abitate', 'abitano', 'abito'], 0, 'noi: -iamo.'),
@@ -1666,7 +1666,7 @@ Object.assign(THEMEN.find(t => t.id === 'it5'), {
     A('„Che lavoro ___ tuo padre?“', ['fa', 'fai', 'faccio', 'fanno'], 0, 'er: fa.'),
     A('„Noi ___ i compiti.“', ['facciamo', 'fammo', 'fate', 'fiamo'], 0, 'noi facciamo.'),
     A('Was heißt „Porta gli occhiali“?', ['Er trägt eine Brille.', 'Er bringt die Augen.', 'Er hat blaue Augen.', 'Er trägt Ohrringe.'], 0, 'portare = tragen.'),
-    A('Was bedeutet „i suoi fratelli“?', ['seine/ihre Geschwister', 'meine Brüder', 'deine Brüder', 'seine Schwestern'], 0, 'suo kann „sein“ oder „ihr“ sein.'),
+    A('Was bedeutet „i suoi fratelli“?', ['seine/ihre Geschwister', 'meine Brüder', 'deine Brüder', 'seine/ihre Schwestern'], 0, 'suo kann „sein“ oder „ihr“ sein.'),
     L('___ (mein) sorella si chiama Lea.', ['Mia'], 'Einzelne Verwandte ohne Artikel.'),
     L('Dove abitano i ___ (deine) nonni?', ['tuoi'], 'männlich Mehrzahl: tuoi.'),
     L('La mia amica ha i capelli ross___.', ['i'], 'i capelli ist männlich Mehrzahl.', 'Ergänze die Endung.'),
@@ -1768,7 +1768,7 @@ Object.assign(THEMEN.find(t => t.id === 'it6'), {
     A('Wie sagst du „Ich mache nie Sport“?', ['Non faccio mai sport.', 'Faccio mai sport.', 'Mai faccio non sport.', 'Non mai faccio sport.'], 0, 'non vor dem Verb, mai danach.'),
     A('Was heißt „Non mangio niente“?', ['Ich esse nichts.', 'Ich esse nie.', 'Ich esse nicht gern.', 'Ich esse alles.'], 0, 'niente = nichts.'),
     A('„Che ne dici di andare al cinema?“ ist …', ['ein Vorschlag', 'eine Absage', 'eine Zusage', 'eine Frage nach dem Preis'], 0, 'Che ne dici di …? = Was hältst du davon, …?'),
-    A('Wie sagst du höflich ab?', ['Mi dispiace, non posso.', 'Volentieri!', 'Che bella idea!', 'D’accordo!'], 0, 'mi dispiace = es tut mir leid.'),
+    A('Wie sagst du höflich ab?', ['Mi dispiace, non posso.', 'Volentieri!', 'Che bella idea, grazie!', 'D’accordo!'], 0, 'mi dispiace = es tut mir leid.'),
     A('Welche Form? „Il sabato io ___ con gli amici.“', ['esco', 'uscio', 'esci', 'usco'], 0, 'uscire: esco, esci, esce.'),
     A('Welche Form? „Loro ___ in piscina.“', ['vanno', 'vano', 'andano', 'vate'], 0, 'andare: loro vanno.'),
     A('„Suono“ oder „gioco“? „___ il violino.“', ['Suono', 'Gioco', 'Recito', 'Faccio'], 0, 'Instrumente: suonare.'),
@@ -1790,8 +1790,8 @@ Object.assign(THEMEN.find(t => t.id === 'it6'), {
     S('Ordne zu einem Satz.', ['Non', 'vado', 'mai', 'allo', 'stadio.'], 'Non vado mai allo stadio.', true),
     S('Ordne von immer zu nie.', ['sempre', 'spesso', 'qualche volta', 'raramente', 'mai'], 'immer, oft, manchmal, selten, nie.'),
     H('Faccio nuoto due volte alla settimana.', 'Wie oft schwimmt die Person?', ['zweimal pro Woche', 'jeden Tag', 'zweimal im Monat', 'nie'], 0, 'due volte alla settimana.'),
-    H('Mi dispiace, stasera non posso, devo studiare.', 'Was sagt die Person?', ['Sie sagt ab, weil sie lernen muss.', 'Sie sagt zu.', 'Sie schlägt etwas vor.', 'Sie kommt später.'], 0, 'non posso = ich kann nicht, devo studiare = ich muss lernen.'),
-    H('A Luca non piace per niente ballare.', 'Was stimmt?', ['Luca mag Tanzen überhaupt nicht.', 'Luca tanzt sehr gern.', 'Luca tanzt nie mit Lisa.', 'Luca mag nur Tanzmusik.'], 0, 'non … per niente = überhaupt nicht.'),
+    H('Mi dispiace, stasera non posso, devo studiare.', 'Was sagt die Person?', ['Sie sagt ab, weil sie lernen muss.', 'Sie sagt zu.', 'Sie schlägt ein anderes Treffen vor.', 'Sie kommt später.'], 0, 'non posso = ich kann nicht, devo studiare = ich muss lernen.'),
+    H('A Luca non piace per niente ballare.', 'Was stimmt?', ['Luca mag Tanzen überhaupt nicht.', 'Luca tanzt sehr gern.', 'Luca tanzt nie mit seiner Lisa.', 'Luca mag nur Tanzmusik.'], 0, 'non … per niente = überhaupt nicht.'),
     D('Ti va di andare al cinema?', ['Ti va di andare al cinema?'], 'Hast du Lust, ins Kino zu gehen?'),
     D('Non faccio niente.', ['Non faccio niente.'], 'Ich mache nichts.'),
     D('Ci vediamo alle cinque.', ['Ci vediamo alle cinque.'], 'Wir sehen uns um fünf.'),
@@ -2125,7 +2125,7 @@ Object.assign(THEMEN.find(t => t.id === 'kul1'), {
   ],
   pool: [
     A('Was bekommst du, wenn du in Italien „un caffè“ bestellst?', ['einen Espresso', 'einen Verlängerten', 'einen Milchkaffee', 'einen Eiskaffee'], 0, 'caffè = Espresso.'),
-    A('Was ist „il primo“?', ['der erste Gang, z. B. Pasta', 'die Vorspeise', 'die Nachspeise', 'das Frühstück'], 0, 'primo: Pasta, Risotto, Suppe.'),
+    A('Was ist „il primo“?', ['der erste Gang, z. B. Pasta', 'die Vorspeise, z. B. Salat', 'die Nachspeise', 'das Frühstück'], 0, 'primo: Pasta, Risotto, Suppe.'),
     A('Was ist „il contorno“?', ['die Beilage', 'die Rechnung', 'das Gedeck', 'die Suppe'], 0, 'contorno = Beilage.'),
     A('Wie heißt das Abendessen?', ['la cena', 'il pranzo', 'la colazione', 'la merenda'], 0, 'cena = Abendessen, pranzo = Mittagessen.'),
     A('Was sagst du vor dem Essen?', ['Buon appetito!', 'Buonanotte!', 'Salute!', 'Buon compleanno!'], 0, 'Buon appetito = Guten Appetit.'),
@@ -2211,7 +2211,7 @@ Object.assign(THEMEN.find(t => t.id === 'kul2'), {
   ],
   pool: [
     A('Wie viele Regionen hat Italien?', ['20', '9', '12', '50'], 0, 'Italien hat 20 Regionen, Österreich 9 Bundesländer.'),
-    A('Was ist „il Po“?', ['der längste Fluss Italiens', 'ein See', 'ein Berg', 'eine Insel'], 0, 'Der Po fließt durch den Norden.'),
+    A('Was ist „il Po“?', ['der längste Fluss Italiens', 'ein See', 'ein Berg in den Alpen', 'eine Insel'], 0, 'Der Po fließt durch den Norden.'),
     A('Was ist „l’Etna“?', ['ein Vulkan', 'ein Fluss', 'eine Stadt', 'ein Fest'], 0, 'Der Ätna steht auf Sizilien.'),
     A('Was ist die Hauptstadt Italiens?', ['Roma', 'Milano', 'Napoli', 'Torino'], 0, 'Roma ist die Hauptstadt.'),
     A('Wie heißt Florenz auf Italienisch?', ['Firenze', 'Venezia', 'Florenzia', 'Torino'], 0, 'Florenz = Firenze.'),
@@ -2299,7 +2299,7 @@ mehr('it4', [
   L('Sono ___ nove. (Es ist neun Uhr.)', 'le', 'Uhrzeit: sono le …, außer è l’una.'),
   A('Wie sagst du „Es ist ein Uhr“?', ['È l’una.', 'Sono le una.', 'È le uno.', 'Sono l’una.'], 0, 'Bei eins steht die Einzahl: è l’una.'),
   S('Ordne die Wörter zu einem Satz.', ['Può', 'ripetere,', 'per', 'favore?'], 'Höfliche Bitte an die Lehrkraft.'),
-  H('Aprite il libro a pagina venti.', 'Was sollt ihr tun?', ['das Buch auf Seite 20 aufschlagen', 'das Buch schließen', 'Seite 12 abschreiben', 'zwanzig Sätze schreiben'], 0, 'aprire = öffnen, venti = 20.')
+  H('Aprite il libro a pagina venti.', 'Was sollt ihr tun?', ['das Buch auf Seite 20 aufschlagen', 'das Buch schließen', 'den Text auf Seite 12 abschreiben', 'zwanzig Sätze schreiben'], 0, 'aprire = öffnen, venti = 20.')
 ], [['la lavagna', 'die Tafel'], ['il gesso', 'die Kreide'], ['la cattedra', 'das Lehrerpult'], ['la pausa', 'die Pause']]);
 mehr('it5', [
   L('___ sorella si chiama Giulia. (meine)', 'Mia', 'Bei Verwandten in der Einzahl ohne Artikel: mia sorella.'),
@@ -2337,7 +2337,7 @@ mehr('it10', [
   H('Il treno per Firenze parte dal binario tre.', 'Von welchem Bahnsteig fährt der Zug?', ['Bahnsteig 3', 'Bahnsteig 13', 'Bahnsteig 30', 'Bahnsteig 6'], 0, 'il binario = das Gleis; tre = 3.')
 ], [['il distributore', 'die Tankstelle'], ['la mappa', 'der Stadtplan'], ['la valigia', 'der Koffer'], ['il binario', 'das Gleis']]);
 mehr('kul1', [
-  A('Was ist „il pesto alla genovese“ hauptsächlich?', ['eine Sauce mit Basilikum', 'eine Tomatensuppe', 'ein Nachtisch', 'ein Fischgericht'], 0, 'Pesto aus Genua: Basilikum, Öl, Pinienkerne, Käse.'),
+  A('Was ist „il pesto alla genovese“ hauptsächlich?', ['eine Sauce mit Basilikum', 'eine kalte Tomatensuppe', 'ein Nachtisch', 'ein Fischgericht'], 0, 'Pesto aus Genua: Basilikum, Öl, Pinienkerne, Käse.'),
   A('Aus welcher Stadt stammt die Pizza Margherita der Überlieferung nach?', ['Napoli', 'Torino', 'Venezia', 'Trieste'], 0, 'Neapel gilt als Heimat der Pizza.'),
   Z('Dolce o salato?', ['dolce', 'salato'], [['il tiramisù', 0], ['le lasagne', 1], ['il gelato', 0], ['il prosciutto', 1]], 'dolce = süß, salato = salzig.'),
   L('Al bar un caffè si chiama spesso anche „un ___“.', 'espresso', 'Wer „un caffè“ bestellt, bekommt einen Espresso.'),

@@ -104,7 +104,7 @@ Object.assign(THEMEN.find(t => t.id === 'it0'), {
     S('Ordne die Wörter zu einer Bitte.', ['Può', 'ripetere,', 'per', 'favore?'], 'Può ripetere, per favore?', true),
     S('Ordne die Grüße nach der Tageszeit, vom Morgen bis zur Nacht.', ['Buongiorno', 'Buonasera', 'Buonanotte'], 'Buongiorno, Buonasera, Buonanotte.'),
     H('Buonasera, signora.', 'Was hörst du?', ['einen Gruß am Abend', 'einen Gruß am Morgen', 'einen Abschied vor dem Schlafen', 'einen Dank'], 0, 'buonasera = guten Abend.'),
-    H('Non ho capito.', 'Was sagt die Person?', ['Sie hat nicht verstanden.', 'Sie weiß es nicht.', 'Sie hat eine Frage.', 'Sie will gehen.'], 0, 'Non ho capito = ich habe nicht verstanden.'),
+    H('Non ho capito.', 'Was sagt die Person?', ['Sie hat nicht verstanden.', 'Sie weiß es leider nicht.', 'Sie hat eine Frage.', 'Sie will gehen.'], 0, 'Non ho capito = ich habe nicht verstanden.'),
     H('Aprite il libro, per favore.', 'Was sollt ihr tun?', ['das Buch aufschlagen', 'das Buch schließen', 'zuhören', 'schreiben'], 0, 'aprite = öffnet.'),
     D('Ciao, a domani!', ['Ciao, a domani!'], 'Tschüss, bis morgen!'),
     D('Arrivederci!', ['Arrivederci!'], 'Auf Wiedersehen. Achte auf das doppelte r.'),

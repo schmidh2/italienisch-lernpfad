@@ -43,7 +43,7 @@ mehr('it4', [
   L('Sono ___ nove. (Es ist neun Uhr.)', 'le', 'Uhrzeit: sono le …, außer è l’una.'),
   A('Wie sagst du „Es ist ein Uhr“?', ['È l’una.', 'Sono le una.', 'È le uno.', 'Sono l’una.'], 0, 'Bei eins steht die Einzahl: è l’una.'),
   S('Ordne die Wörter zu einem Satz.', ['Può', 'ripetere,', 'per', 'favore?'], 'Höfliche Bitte an die Lehrkraft.'),
-  H('Aprite il libro a pagina venti.', 'Was sollt ihr tun?', ['das Buch auf Seite 20 aufschlagen', 'das Buch schließen', 'Seite 12 abschreiben', 'zwanzig Sätze schreiben'], 0, 'aprire = öffnen, venti = 20.')
+  H('Aprite il libro a pagina venti.', 'Was sollt ihr tun?', ['das Buch auf Seite 20 aufschlagen', 'das Buch schließen', 'den Text auf Seite 12 abschreiben', 'zwanzig Sätze schreiben'], 0, 'aprire = öffnen, venti = 20.')
 ], [['la lavagna', 'die Tafel'], ['il gesso', 'die Kreide'], ['la cattedra', 'das Lehrerpult'], ['la pausa', 'die Pause']]);
 mehr('it5', [
   L('___ sorella si chiama Giulia. (meine)', 'Mia', 'Bei Verwandten in der Einzahl ohne Artikel: mia sorella.'),
@@ -81,7 +81,7 @@ mehr('it10', [
   H('Il treno per Firenze parte dal binario tre.', 'Von welchem Bahnsteig fährt der Zug?', ['Bahnsteig 3', 'Bahnsteig 13', 'Bahnsteig 30', 'Bahnsteig 6'], 0, 'il binario = das Gleis; tre = 3.')
 ], [['il distributore', 'die Tankstelle'], ['la mappa', 'der Stadtplan'], ['la valigia', 'der Koffer'], ['il binario', 'das Gleis']]);
 mehr('kul1', [
-  A('Was ist „il pesto alla genovese“ hauptsächlich?', ['eine Sauce mit Basilikum', 'eine Tomatensuppe', 'ein Nachtisch', 'ein Fischgericht'], 0, 'Pesto aus Genua: Basilikum, Öl, Pinienkerne, Käse.'),
+  A('Was ist „il pesto alla genovese“ hauptsächlich?', ['eine Sauce mit Basilikum', 'eine kalte Tomatensuppe', 'ein Nachtisch', 'ein Fischgericht'], 0, 'Pesto aus Genua: Basilikum, Öl, Pinienkerne, Käse.'),
   A('Aus welcher Stadt stammt die Pizza Margherita der Überlieferung nach?', ['Napoli', 'Torino', 'Venezia', 'Trieste'], 0, 'Neapel gilt als Heimat der Pizza.'),
   Z('Dolce o salato?', ['dolce', 'salato'], [['il tiramisù', 0], ['le lasagne', 1], ['il gelato', 0], ['il prosciutto', 1]], 'dolce = süß, salato = salzig.'),
   L('Al bar un caffè si chiama spesso anche „un ___“.', 'espresso', 'Wer „un caffè“ bestellt, bekommt einen Espresso.'),

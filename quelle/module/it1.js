@@ -58,7 +58,7 @@ Object.assign(THEMEN.find(t => t.id === 'it1'), {
     A('Welche Zahl ist „quattordici“?', ['14', '4', '40', '15'], 0, 'quattordici = 14.'),
     A('Was heißt „chiocciola“ in einer Mailadresse?', ['@', 'Punkt', 'Bindestrich', 'Unterstrich'], 0, 'chiocciola = Schnecke = @.'),
     A('Du fragst deine Italienischlehrerin, wie es ihr geht.', ['Come sta?', 'Come stai?', 'Come ti chiami?', 'Come si scrive?'], 0, 'Höflich: Come sta?'),
-    A('Was bedeutet „Così così“?', ['nicht besonders, so lala', 'sehr gut', 'so ist es', 'bis dann'], 0, 'così così = so lala.'),
+    A('Was bedeutet „Così così“?', ['nicht besonders, so lala', 'sehr gut, danke', 'so ist es', 'bis dann'], 0, 'così così = so lala.'),
     A('Welche Farbe ist „giallo“?', ['gelb', 'grün', 'grau', 'weiß'], 0, 'giallo = gelb (klingt wie „dschallo“).'),
     A('„Non mi piace il calcio“ heißt …', ['Ich mag Fußball nicht.', 'Ich mag Fußball.', 'Ich spiele nie Fußball.', 'Magst du Fußball?'], 0, 'non mi piace = gefällt mir nicht.'),
     A('Welche Frage passt zur Antwort „Parlo tedesco e inglese.“?', ['Che lingue parli?', 'Di che colore è?', 'Quanti anni hai?', 'Come ti chiami?'], 0, 'lingue = Sprachen.'),

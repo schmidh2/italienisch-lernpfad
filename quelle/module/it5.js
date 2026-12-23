@@ -61,7 +61,7 @@ Object.assign(THEMEN.find(t => t.id === 'it5'), {
     A('„Che lavoro ___ tuo padre?“', ['fa', 'fai', 'faccio', 'fanno'], 0, 'er: fa.'),
     A('„Noi ___ i compiti.“', ['facciamo', 'fammo', 'fate', 'fiamo'], 0, 'noi facciamo.'),
     A('Was heißt „Porta gli occhiali“?', ['Er trägt eine Brille.', 'Er bringt die Augen.', 'Er hat blaue Augen.', 'Er trägt Ohrringe.'], 0, 'portare = tragen.'),
-    A('Was bedeutet „i suoi fratelli“?', ['seine/ihre Geschwister', 'meine Brüder', 'deine Brüder', 'seine Schwestern'], 0, 'suo kann „sein“ oder „ihr“ sein.'),
+    A('Was bedeutet „i suoi fratelli“?', ['seine/ihre Geschwister', 'meine Brüder', 'deine Brüder', 'seine/ihre Schwestern'], 0, 'suo kann „sein“ oder „ihr“ sein.'),
     L('___ (mein) sorella si chiama Lea.', ['Mia'], 'Einzelne Verwandte ohne Artikel.'),
     L('Dove abitano i ___ (deine) nonni?', ['tuoi'], 'männlich Mehrzahl: tuoi.'),
     L('La mia amica ha i capelli ross___.', ['i'], 'i capelli ist männlich Mehrzahl.', 'Ergänze die Endung.'),

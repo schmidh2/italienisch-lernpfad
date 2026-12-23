@@ -71,7 +71,7 @@ Object.assign(THEMEN.find(t => t.id === 'it2'), {
   pool: [
     A('Du willst keine Zwiebel auf der Pizza. Was sagst du?', ['Senza cipolla, per favore.', 'Con cipolla, per favore.', 'La cipolla è mia.', 'Una cipolla, grazie.'], 0, 'senza = ohne.'),
     D('Per me una pizza ai funghi.', ['Per me una pizza ai funghi.'], 'Für mich eine Pizza mit Pilzen.'),
-    A('Wie bestellst du höflich?', ['Vorrei un cornetto, per favore.', 'Voglio cornetto!', 'Cornetto, subito.', 'Ho un cornetto.'], 0, 'vorrei = ich hätte gern.'),
+    A('Wie bestellst du höflich?', ['Vorrei un cornetto, per favore.', 'Voglio un cornetto, subito!', 'Cornetto, subito.', 'Ho un cornetto.'], 0, 'vorrei = ich hätte gern.'),
     A('Was fragt die Verkäuferin mit „Qualcos’altro?“', ['Noch etwas?', 'Wie viel?', 'Welche Sorte?', 'Wer ist als Nächstes dran?'], 0, 'qualcos’altro = noch etwas anderes.'),
     A('Du willst bezahlen. Was fragst du?', ['Quant’è?', 'Che ora è?', 'Chi è?', 'Com’è?'], 0, 'Quant’è? = Was macht das?'),
     A('Welcher Artikel passt zu „zaino“?', ['uno', 'un', 'una', 'un’'], 0, 'Vor z steht uno.'),

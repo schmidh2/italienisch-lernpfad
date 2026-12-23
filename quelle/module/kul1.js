@@ -39,7 +39,7 @@ Object.assign(THEMEN.find(t => t.id === 'kul1'), {
   ],
   pool: [
     A('Was bekommst du, wenn du in Italien „un caffè“ bestellst?', ['einen Espresso', 'einen Verlängerten', 'einen Milchkaffee', 'einen Eiskaffee'], 0, 'caffè = Espresso.'),
-    A('Was ist „il primo“?', ['der erste Gang, z. B. Pasta', 'die Vorspeise', 'die Nachspeise', 'das Frühstück'], 0, 'primo: Pasta, Risotto, Suppe.'),
+    A('Was ist „il primo“?', ['der erste Gang, z. B. Pasta', 'die Vorspeise, z. B. Salat', 'die Nachspeise', 'das Frühstück'], 0, 'primo: Pasta, Risotto, Suppe.'),
     A('Was ist „il contorno“?', ['die Beilage', 'die Rechnung', 'das Gedeck', 'die Suppe'], 0, 'contorno = Beilage.'),
     A('Wie heißt das Abendessen?', ['la cena', 'il pranzo', 'la colazione', 'la merenda'], 0, 'cena = Abendessen, pranzo = Mittagessen.'),
     A('Was sagst du vor dem Essen?', ['Buon appetito!', 'Buonanotte!', 'Salute!', 'Buon compleanno!'], 0, 'Buon appetito = Guten Appetit.'),

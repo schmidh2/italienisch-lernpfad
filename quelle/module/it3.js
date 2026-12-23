@@ -62,7 +62,7 @@ Object.assign(THEMEN.find(t => t.id === 'it3'), {
   ],
   pool: [
     A('Welcher Artikel gehört zu „studenti“?', ['gli', 'i', 'le', 'lo'], 0, 's + Konsonant, männlich Mehrzahl: gli studenti.'),
-    A('Welcher Artikel gehört zu „estate“?', ['l’ (weiblich)', 'il', 'lo', 'le'], 0, 'l’estate ist weiblich.'),
+    A('Welcher Artikel gehört zu „estate“?', ['l’ (weiblich)', 'il', 'lo', 'le (Mehrzahl)'], 0, 'l’estate ist weiblich.'),
     A('Welcher Monat kommt nach „giugno“?', ['luglio', 'maggio', 'agosto', 'gennaio'], 0, 'giugno (Juni), luglio (Juli).'),
     A('Wie sagst du „am 1. Mai“?', ['il primo maggio', 'il uno maggio', 'nel primo maggio', 'il maggio uno'], 0, 'Beim Ersten steht primo.'),
     A('Welche Form passt? „Noi ___ a Graz.“', ['abitiamo', 'abitate', 'abitano', 'abito'], 0, 'noi: -iamo.'),

@@ -43,7 +43,7 @@ Object.assign(THEMEN.find(t => t.id === 'kul2'), {
   ],
   pool: [
     A('Wie viele Regionen hat Italien?', ['20', '9', '12', '50'], 0, 'Italien hat 20 Regionen, Österreich 9 Bundesländer.'),
-    A('Was ist „il Po“?', ['der längste Fluss Italiens', 'ein See', 'ein Berg', 'eine Insel'], 0, 'Der Po fließt durch den Norden.'),
+    A('Was ist „il Po“?', ['der längste Fluss Italiens', 'ein See', 'ein Berg in den Alpen', 'eine Insel'], 0, 'Der Po fließt durch den Norden.'),
     A('Was ist „l’Etna“?', ['ein Vulkan', 'ein Fluss', 'eine Stadt', 'ein Fest'], 0, 'Der Ätna steht auf Sizilien.'),
     A('Was ist die Hauptstadt Italiens?', ['Roma', 'Milano', 'Napoli', 'Torino'], 0, 'Roma ist die Hauptstadt.'),
     A('Wie heißt Florenz auf Italienisch?', ['Firenze', 'Venezia', 'Florenzia', 'Torino'], 0, 'Florenz = Firenze.'),
