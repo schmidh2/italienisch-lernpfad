@@ -442,6 +442,7 @@
   .ipadtipp{margin:0 0 14px;font-size:.9rem;line-height:1.45;color:var(--ink-soft)}
   .ipadtipp strong{color:var(--ink)}
   @media print{.ipadtipp{display:none}}
+  .zeige{font-size:1.25rem;font-weight:600;text-align:center;margin:10px 0 14px;padding:12px 14px;border-radius:10px;background:var(--soft)}
 
 </style>
 </head>
@@ -2359,6 +2360,28 @@ mehr('kul2', [
 
 }
 
+{
+/* ===== module/zz-wortschatz.js ===== */
+/* Weiterer Wortschatz je Kapitel, selbst nach dem Thema des Kapitels ausgewählt. Form: italienisch=deutsch;… */
+const MEHR = {
+it0: `il sole=die Sonne;la luna=der Mond;l’acqua=das Wasser;la chiesa=die Kirche;il giorno=der Tag;lo gnocco=das Nockerl;la pizza=die Pizza;Grazie mille!=Vielen Dank!;la zucchina=die Zucchini;la ciliegia=die Kirsche;il ghiaccio=das Eis (gefroren);l’aglio orsino=der Bärlauch;il maglione=der Pullover;la bottiglia=die Flasche;il figlio unico=das Einzelkind;lo scoiattolo=das Eichhörnchen;la sciarpa=der Schal;la moglie=die Ehefrau;il foglio=das Blatt Papier`,
+it1: `il nome=der Vorname;l’età=das Alter;la città=die Stadt;il paese=das Land, das Dorf;l’Austria=Österreich;l’indirizzo=die Adresse;il cellulare=das Handy;la posta elettronica=die E-Mail;chiamarsi=heißen;Sto bene.=Mir geht es gut.;Così e così.=So lala.;Arrivo subito.=Ich komme gleich.;lo studente=der Schüler, der Student;la studentessa=die Schülerin, die Studentin;la residenza=der Wohnsitz;la data di nascita=das Geburtsdatum;il luogo di nascita=der Geburtsort;single=ledig;il compagno di classe=der Mitschüler;la carta d’identità=der Personalausweis;compilare un modulo=ein Formular ausfüllen;Molto lieto.=Sehr erfreut.;Ti presento Luca.=Darf ich dir Luca vorstellen?`,
+it3: `marzo=März;aprile=April;maggio=Mai;settembre=September;ottobre=Oktober;novembre=November;dicembre=Dezember;ascoltare=hören, zuhören;il cantante=der Sänger;festeggiare=feiern;regalare=schenken;spegnere le candeline=die Kerzen ausblasen;lo spartito=die Noten (Musik);il tamburo=die Trommel;il coro=der Chor;la stagione=die Jahreszeit`,
+it2: `il cappuccino=der Cappuccino;il caffè=der Espresso, der Kaffee;l’aranciata=die Orangenlimonade;il tè=der Tee;il tramezzino=das Toastbrot-Sandwich;la focaccia=das Fladenbrot;lo scontrino=der Kassenbon;il tavolino=das Tischchen;Vorrei …=Ich hätte gern …;Altro?=Noch etwas?;Nient’altro.=Sonst nichts.;caldo=heiß, warm;freddo=kalt;ordinare=bestellen;pagare=bezahlen;la brioche=die Brioche;il ghiacciolo=das Stangeneis;la pallina di gelato=die Eiskugel;la mancia=das Trinkgeld;il bancone=die Theke;da portare via=zum Mitnehmen;Si accomodi!=Nehmen Sie Platz!;amaro=bitter`,
+it9: `l’aceto=der Essig;un etto di=hundert Gramm;un chilo di=ein Kilo;un litro di=ein Liter;il mercato=der Markt;tagliare=schneiden;cuocere=garen, kochen;mescolare=umrühren;la lista della spesa=die Einkaufsliste;il carrello=der Einkaufswagen;la cassa=die Kassa;il sacchetto=das Sackerl;la melanzana=die Melanzani;il peperone=der Paprika;il fungo=der Pilz;l’insalata=der Salat;il prezzemolo=die Petersilie;il lievito=die Hefe, das Backpulver;la padella=die Pfanne;impastare=kneten;grattugiare=reiben;bollire=sieden;friggere=frittieren, braten;assaggiare=kosten, probieren`,
+kul1: `il capoluogo=die Regionshauptstadt;la penisola=die Halbinsel;la costa=die Küste;la collina=der Hügel;la pianura=die Ebene;la specialità=die Spezialität;l’oliva=die Olive;l’uva=die Weintraube;il panorama=die Aussicht;il borgo=der kleine alte Ort;il porto=der Hafen;lo scoglio=die Klippe;la vigna=der Weingarten;l’uliveto=der Olivenhain;il faro=der Leuchtturm;il ghiacciaio=der Gletscher;la sorgente=die Quelle;il raccolto=die Ernte;il forno a legna=der Holzofen;la sagra=das Dorffest mit Essen;fatto in casa=hausgemacht`,
+it5: `il padre=der Vater;la madre=die Mutter;magro=schlank;castano=braunhaarig;i capelli=die Haare;l’infermiere=der Krankenpfleger;l’avvocato=der Anwalt;l’impiegato=der Angestellte;il marito=der Ehemann;il nipote=der Enkel, der Neffe;il suocero=der Schwiegervater;i gemelli=die Zwillinge;la barba=der Bart;i baffi=der Schnurrbart;riccio=lockig;liscio=glatt;gentile=freundlich;generoso=großzügig;testardo=stur;il parrucchiere=der Friseur;il giornalista=der Journalist;il contadino=der Bauer;disoccupato=arbeitslos;in pensione=in Pension`,
+it4: `la biblioteca=die Bibliothek;il banco=die Schulbank;la matematica=Mathematik;la geografia=Geografie;le scienze=Naturwissenschaften;il compito=die Aufgabe;l’interrogazione=die mündliche Prüfung;il voto=die Note;l’intervallo=die Pause;Che ore sono?=Wie spät ist es?;difficile=schwierig;la colla=der Klebstoff;il cestino=der Papierkorb;il corridoio=der Gang;la presidenza=die Direktion;la gita scolastica=der Schulausflug;essere promosso=aufsteigen;essere bocciato=durchfallen;ripassare=wiederholen (Stoff);copiare=abschreiben;spiegare=erklären;la campanella=die Schulglocke`,
+it8: `pettinarsi=sich kämmen;tornare a casa=heimkommen;sbadigliare=gähnen;asciugarsi=sich abtrocknen;truccarsi=sich schminken;radersi=sich rasieren;apparecchiare=den Tisch decken;sparecchiare=den Tisch abräumen;fare il letto=das Bett machen;portare fuori il cane=den Hund hinausführen;il sapone=die Seife;il dentifricio=die Zahnpasta;il pettine=der Kamm`,
+it7: `la camera=das Zimmer;la lampada=die Lampe;il frigorifero=der Kühlschrank;la lavatrice=die Waschmaschine;il comodino=das Nachtkästchen;il cuscino=der Polster;la coperta=die Decke;il lenzuolo=das Leintuch;il quadro=das Bild (Gemälde);la mensola=das Wandbrett;il lavandino=das Waschbecken;la vasca da bagno=die Badewanne;la cantina=der Keller;la soffitta=der Dachboden;le scale=die Stiege;in mezzo a=mitten in`,
+it6: `la palestra di roccia=die Kletterhalle;andare in bici=Rad fahren;sciare=Ski fahren;leggere=lesen;uscire=ausgehen;incontrare gli amici=Freunde treffen;il concerto=das Konzert;la squadra=die Mannschaft;allenarsi=trainieren;vincere=gewinnen;perdere=verlieren;Ti va?=Hast du Lust?;Mi dispiace, non posso.=Tut mir leid, ich kann nicht.;Che peccato!=Wie schade!;domani pomeriggio=morgen Nachmittag;l’arrampicata=das Klettern;il ciclismo=der Radsport;la pallacanestro=der Basketball;il fumetto=der Comic;fare una passeggiata=spazieren gehen;fare un giro=eine Runde drehen;fare spese=shoppen gehen;collezionare=sammeln;l’appuntamento=die Verabredung;rimandare=verschieben;Ci sto!=Ich bin dabei!`,
+kul2: `la carta geografica=die Landkarte;l’abitante=der Einwohner;il confine=die Grenze;il dialetto=der Dialekt;la tradizione=der Brauch;il Natale=Weihnachten;la Pasqua=Ostern;il Capodanno=Neujahr;la Befana=die Dreikönigshexe;il Ferragosto=der Feiertag am 15. August;la maschera=die Maske;i fuochi d’artificio=das Feuerwerk;il presepe=die Krippe;l’albero di Natale=der Christbaum;la vigilia=der Heilige Abend, der Vorabend;la processione=die Prozession;la sfilata=der Umzug;il patrono=der Schutzheilige;Felice anno nuovo!=Ein glückliches neues Jahr!;Buone feste!=Schöne Feiertage!;lo stivale=der Stiefel;il continente=der Kontinent;la bandiera=die Flagge;il municipio=das Rathaus;la festa nazionale=der Nationalfeiertag;il pranzo di famiglia=das Familienessen;il regalo di Natale=das Weihnachtsgeschenk;la neve=der Schnee;l’uovo di Pasqua=das Osterei;il costume=das Kostüm;i coriandoli=das Konfetti;la gente=die Leute;l’usanza=die Sitte`,
+it10: `l’autobus=der Autobus;il tram=die Straßenbahn;la metropolitana=die U-Bahn;la bicicletta=das Fahrrad;il motorino=das Moped;la fermata=die Haltestelle;andata e ritorno=hin und zurück;il ritardo=die Verspätung;la strada=die Straße;girare a destra=rechts abbiegen;girare a sinistra=links abbiegen;il quartiere=das Stadtviertel;il casco=der Helm;la patente=der Führerschein;il parcheggio=der Parkplatz;il marciapiede=der Gehsteig;le strisce pedonali=der Zebrastreifen;il sottopassaggio=die Unterführung;la coincidenza=der Anschluss (Zug);obliterare=den Fahrschein entwerten;scendere=aussteigen;salire=einsteigen;cambiare=umsteigen, wechseln;perdere il treno=den Zug versäumen`,
+};
+for (const t of THEMEN) if (MEHR[t.id] && t.karten) t.karten.push(...MEHR[t.id].split(';').map(p => p.split('=')));
+
+}
+
 const LIZENZEN = [["Fira Sans: SIL Open Font License 1.1","Digitized data copyright 2012-2016, The Mozilla Foundation and Telefonica S.A.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://openfontlicense.org\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"],["Ubuntu: Ubuntu Font Licence 1.0","Copyright 2011 Canonical Ltd. Licensed under the Ubuntu Font Licence 1.0\n\n-------------------------------\nUBUNTU FONT LICENCE Version 1.0\n-------------------------------\n\nPREAMBLE\nThis licence allows the licensed fonts to be used, studied, modified and\nredistributed freely. The fonts, including any derivative works, can be\nbundled, embedded, and redistributed provided the terms of this licence\nare met. The fonts and derivatives, however, cannot be released under\nany other licence. The requirement for fonts to remain under this\nlicence does not require any document created using the fonts or their\nderivatives to be published under this licence, as long as the primary\npurpose of the document is not to be a vehicle for the distribution of\nthe fonts.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this licence and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Original Version\" refers to the collection of Font Software components\nas received under this licence.\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to\na new environment.\n\n\"Copyright Holder(s)\" refers to all individuals and companies who have a\ncopyright ownership of the Font Software.\n\n\"Substantially Changed\" refers to Modified Versions which can be easily\nidentified as dissimilar to the Font Software by users of the Font\nSoftware comparing the Original Version with the Modified Version.\n\nTo \"Propagate\" a work means to do anything with it that, without\npermission, would make you directly or secondarily liable for\ninfringement under applicable copyright law, except executing it on a\ncomputer or modifying a private copy. Propagation includes copying,\ndistribution (with or without modification and with or without charging\na redistribution fee), making available to the public, and in some\ncountries other activities as well.\n\nPERMISSION & CONDITIONS\nThis licence does not grant any rights under trademark law and all such\nrights are reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of the Font Software, to propagate the Font Software, subject to\nthe below conditions:\n\n1) Each copy of the Font Software must contain the above copyright\nnotice and this licence. These can be included either as stand-alone\ntext files, human-readable headers or in the appropriate machine-\nreadable metadata fields within text or binary files as long as those\nfields can be easily viewed by the user.\n\n2) The font name complies with the following:\n(a) The Original Version must retain its name, unmodified.\n(b) Modified Versions which are Substantially Changed must be renamed to\navoid use of the name of the Original Version or similar names entirely.\n(c) Modified Versions which are not Substantially Changed must be\nrenamed to both (i) retain the name of the Original Version and (ii) add\nadditional naming elements to distinguish the Modified Version from the\nOriginal Version. The name of such Modified Versions must be the name of\nthe Original Version, with \"derivative X\" where X represents the name of\nthe new work, appended to that name.\n\n3) The name(s) of the Copyright Holder(s) and any contributor to the\nFont Software shall not be used to promote, endorse or advertise any\nModified Version, except (i) as required by this licence, (ii) to\nacknowledge the contribution(s) of the Copyright Holder(s) or (iii) with\ntheir explicit written permission.\n\n4) The Font Software, modified or unmodified, in part or in whole, must\nbe distributed entirely under this licence, and must not be distributed\nunder any other licence. The requirement for fonts to remain under this\nlicence does not affect any document created using the Font Software,\nexcept any version of the Font Software extracted from a document\ncreated using the Font Software may only be distributed under this\nlicence.\n\nTERMINATION\nThis licence becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nCOPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER\nDEALINGS IN THE FONT SOFTWARE.\n"]];
 /* ===== teile/04-kern.js ===== */
 /* ==========================================================================
@@ -2618,6 +2641,37 @@ function itFeld(opt) {
   return { inp, leiste: sonderleiste(inp) };
 }
 
+/* Zwei Karten sind zu ähnlich, wenn Wort oder eine deutsche Bedeutung übereinstimmen. */
+const teile = de => de.replace(/\([^)]*\)/g, ' ').split(/[,;]|\s\/\s/).map(x => grundform(x)).filter(Boolean);
+const verwechselbar = (a, b) => grundform(a.it) === grundform(b.it) || teile(a.de).some(x => teile(b.de).includes(x));
+
+/* Übersetzungsrichtung für alle Übungen. Gespeichert ist die Sprache der Frage: 'it' (Italienisch → Deutsch), 'de' (Deutsch → Italienisch) oder 'gemischt'. */
+const richtungWahl = () => prog.einst.vokRichtung || 'gemischt';
+const frageFremd = () => { const w = richtungWahl(); return w === 'gemischt' ? Math.random() < 0.5 : w === 'it'; };
+const RICHTUNGEN = [['gemischt', 'gemischt'], ['it', 'nur Italienisch → Deutsch'], ['de', 'nur Deutsch → Italienisch']];
+function richtungFeld(nachher) {
+  return h('div', { class: 'optionen' }, h('label', null, 'Übersetzen: ', h('select', { onchange: e => { prog.einst.vokRichtung = e.target.value; saveProg(); if (nachher) nachher(); } },
+    RICHTUNGEN.map(([v, n]) => h('option', { value: v, selected: richtungWahl() === v }, n)))));
+}
+
+/* Übersetzungsaufgaben aus den Wörtern des Kapitels. Die falschen Antworten sind möglichst von derselben Art (Wort oder Satz). */
+function uebersetzAufgaben(t, anzahl) {
+  const karten = shuffle((t.karten || []).map(k => ({ it: k[0], de: k[1] })));
+  const satz = k => /[.!?…]$/.test(k.it), woerter = k => k.it.split(' ').length;
+  const out = [];
+  for (const k of karten) {
+    if (out.length >= anzahl) break;
+    const nah = shuffle(karten).sort((a, b) => (satz(a) !== satz(k)) - (satz(b) !== satz(k)) || Math.min(3, Math.abs(woerter(a) - woerter(k))) - Math.min(3, Math.abs(woerter(b) - woerter(k))));
+    const gewaehlt = [k];
+    for (const x of nah) { if (gewaehlt.length >= 4) break; if (!gewaehlt.some(y => verwechselbar(x, y))) gewaehlt.push(x); }
+    if (gewaehlt.length < 4) continue;
+    const fremd = frageFremd();
+    const ex = A(fremd ? 'Was heißt das auf Deutsch?' : 'Wie sagt man das auf Italienisch?', gewaehlt.map(x => fremd ? x.de : x.it), 0, k.it + ' = ' + k.de);
+    out.push(Object.assign(ex, { zeige: fremd ? k.it : k.de, zeigeLang: fremd ? 'it' : 'de', optLang: fremd ? 'de' : 'it' }));
+  }
+  return out;
+}
+
 function view(fn) {
   if (cleanup) { cleanup(); cleanup = null; }
   if (hatSynth) { try { speechSynthesis.cancel(); } catch (e) {} }
@@ -2787,6 +2841,7 @@ function hoerHilfe(ex) {
 function buildEx(ex) {
   const box = h('div', { class: 'ex' });
   box.append(h('p', { class: 'ex-frage' }, ex.frage));
+  if (ex.zeige) box.append(h('p', { class: 'zeige', lang: ex.zeigeLang }, ex.zeige));
   if (ex.t === 'hoeren') box.append(h('div', { class: 'audio-zeile hv' }, h('p', { class: 'small' }, 'Du kannst so oft hören, wie du willst. Wähle das Tempo: ▶ normal, 🐢 langsamer, 🐢🐢 langsam, 🐢🐢🐢 sehr langsam.'), tempoKnoepfe(ex.zeilen)));
   else if (ex.audio) box.append(h('p', { class: 'audio-zeile' }, tempoKnoepfe(ex.audio)));
   if (ex.audio) box.append(hoerHilfe(ex));
@@ -3188,7 +3243,8 @@ function themaPage(id) {
     const n = Math.min(RUNDE, t.pool.length);
     wrap.append(h('section', { class: 'abschnitt' }, h('h2', null, 'Jetzt bist du dran'),
       begleiter(BEGLEITER_TIPPS[hashStr(id) % BEGLEITER_TIPPS.length]),
-      h('p', null, `${n} Aufgaben aus einem Vorrat von ${t.pool.length}, jedes Mal neu gemischt. Ab 70 % hast du das Kapitel geschafft.`),
+      h('p', null, `${n} Aufgaben aus einem Vorrat von ${t.pool.length} (darunter Übersetzungen aus den Wörtern des Kapitels), jedes Mal neu gemischt. Ab 70 % hast du das Kapitel geschafft.`),
+      richtungFeld(),
       h('div', { class: 'btnrow' },
         h('a', { class: 'btn', href: '#/ueben/' + id }, p ? 'Nochmal üben' : 'Üben starten'),
         h('a', { class: 'btn sec', href: '#/eltern/abfrage?k=' + id }, 'Zu zweit abfragen'))));
@@ -3211,7 +3267,8 @@ async function ueben(id) {
   /* Aufgaben mit Ton nur, wenn eine lokale italienische Stimme da ist */
   const vorrat = t.pool.filter(ex => !ex.audio || TTS.bereit);
   const ohneTon = vorrat.length < t.pool.length;
-  const tasks = shuffle(vorrat).slice(0, Math.min(RUNDE, vorrat.length)).map(ex => ({ tid: id, ex }));
+  const uebers = uebersetzAufgaben(t, 4);
+  const tasks = shuffle(shuffle(vorrat).slice(0, Math.min(RUNDE, vorrat.length) - uebers.length).concat(uebers)).map(ex => ({ tid: id, ex }));
   const head = h('div', null, h('h1', { class: 'sr' }, 'Üben: ' + t.titel), h('p', { class: 'crumb' }, h('a', { href: '#/thema/' + id }, '← ' + t.titel)));
   if (ohneTon) app.append(h('p', { class: 'hint-box' }, 'Auf diesem Gerät ist keine italienische Stimme installiert, deshalb fehlen die Hör-Aufgaben. Wie du eine Stimme installierst, steht unter „Vorlesen einstellen“ (Link unten auf jeder Seite).'));
   runner(tasks, res => {
@@ -3414,9 +3471,10 @@ function spielLaeuft(t, wrap, bis) {
     gen++;
     buehne.replaceChildren(
       h('p', null, 'Wähle ein Spiel. Du kannst jederzeit wechseln, solange die Zeit läuft.'),
+      richtungFeld(),
       h('div', { class: 'spiel-menue' },
         h('button', { type: 'button', class: 'opt spiel-wahl', onclick: memory }, h('strong', null, '🃏 Paare finden'), h('span', { class: 'small' }, 'Finde die Paare: italienisches Wort und deutsche Bedeutung.')),
-        h('button', { type: 'button', class: 'opt spiel-wahl', onclick: blitz }, h('strong', null, '⚡ Blitz'), h('span', { class: 'small' }, 'Wähle schnell die richtige Übersetzung, hin und zurück.')),
+        h('button', { type: 'button', class: 'opt spiel-wahl', onclick: blitz }, h('strong', null, '⚡ Blitz'), h('span', { class: 'small' }, 'Wähle schnell die richtige Übersetzung in deiner Richtung.')),
         h('button', { type: 'button', class: 'opt spiel-wahl', disabled: ballonKand.length < 4, onclick: ballon }, h('strong', null, '🎈 Ballon-Rätsel'), h('span', { class: 'small' }, 'Rate Wort oder Wendung Buchstabe für Buchstabe. Sechs Fehler und die Ballons sind weg.')),
         h('button', { type: 'button', class: 'opt spiel-wahl', onclick: wahrfalsch }, h('strong', null, '✅ Vero o falso?'), h('span', { class: 'small' }, 'Stimmt die Übersetzung? Entscheide schnell.')),
         h('button', { type: 'button', class: 'opt spiel-wahl', disabled: !TTS.bereit, onclick: hoerBlitz }, h('strong', null, '🎧 Hör-Blitz'), h('span', { class: 'small' }, TTS.bereit ? 'Hör das italienische Wort oder den Satz und wähle die Bedeutung.' : 'Dafür braucht dein Gerät eine italienische Stimme (siehe „Vorlesen einstellen“).')),
@@ -3470,7 +3528,7 @@ function spielLaeuft(t, wrap, bis) {
     const box = h('div');
     function frage() {
       const k = paare[Math.floor(Math.random() * paare.length)];
-      const hin = Math.random() < 0.5;                 /* hin: Italienisch zeigen, Deutsch wählen */
+      const hin = frageFremd();                 /* hin: Italienisch zeigen, Deutsch wählen */
       const zeigt = hin ? k.it : k.de, soll = hin ? k.de : k.it;
       const falsch = []; for (const p of shuffle(paare)) { const x = hin ? p.de : p.it; if (x !== soll && !falsch.includes(x)) falsch.push(x); if (falsch.length === 3) break; }
       const opt = shuffle([soll, ...falsch]);
@@ -3738,16 +3796,13 @@ function vokabelnPage() {
     const max = Math.max(1, ...faecher);
     status.replaceChildren(h('div', { class: 'card' },
       h('h2', null, 'Dein Stand'),
+      richtungFeld(),
       h('p', null, prog.vokabeln.length ? h('span', null, h('strong', null, String(prog.vokabeln.length)), ' Karten, ', h('strong', null, String(faellig)), ' davon heute fällig.') : 'Du hast noch nichts geübt. Wähle unten ein Kapitel und tippe auf „Üben“.'),
       prog.vokabeln.length ? h('div', { class: 'faecher', role: 'img', 'aria-label': 'Karten pro Fach: ' + faecher.map((n, i) => FACH_NAMEN[i] + ' ' + n).join(', ') }, faecher.map((n, i) =>
         h('div', { class: 'fach' }, h('span', { class: 'fach-n' }, String(n)), h('span', { class: 'fach-bar', style: `height:${Math.round(10 + 50 * n / max)}px` }), h('span', { class: 'fach-t' }, FACH_NAMEN[i])))) : null,
       h('div', { class: 'btnrow' },
         prog.vokabeln.length ? h('a', { class: 'btn', href: '#/vokabeln/ueben' }, faellig ? `Üben (${faellig} fällig)` : 'Heute nichts fällig – trotzdem üben') : null),
-      h('p', { class: 'small' }, 'So funktioniert es: Richtig beantwortete Karten kommen nach 1, 3, 7, 14 und 30 Tagen wieder. Eine falsche Karte kommt gleich wieder und beginnt von vorn. Kurze Runden an vielen Tagen sind besser als eine lange Runde.'),
-      prog.vokabeln.length ? h('div', { class: 'optionen' },
-        h('label', null, 'Abfragerichtung: ',
-          h('select', { onchange: e => { prog.einst.vokRichtung = e.target.value; saveProg(); } },
-            [['gemischt', 'gemischt'], ['it', 'Italienisch → Deutsch'], ['de', 'Deutsch → Italienisch']].map(([v, n]) => h('option', { value: v, selected: (prog.einst.vokRichtung || 'gemischt') === v }, n))))) : null));
+      h('p', { class: 'small' }, 'So funktioniert es: Richtig beantwortete Karten kommen nach 1, 3, 7, 14 und 30 Tagen wieder. Eine falsche Karte kommt gleich wieder und beginnt von vorn. Kurze Runden an vielen Tagen sind besser als eine lange Runde.')));
   }
   const filter = h('input', { id: 'vok-suche', type: 'search', placeholder: 'Karten suchen …', 'aria-label': 'Karten suchen', oninput: () => zeichneListe() });
   function zeichneListe() {
@@ -3852,7 +3907,6 @@ async function vokUeben(q) {
   let i = 0;
   const wrap = h('div', { class: 'runner' });
   app.append(wrap);
-  const wahl = prog.einst.vokRichtung || 'gemischt';
   function fertig() {
     saveProg();
     const faellig = prog.vokabeln.filter(v => v.faellig <= heute()).length;
@@ -3870,7 +3924,7 @@ async function vokUeben(q) {
   function step() {
     if (i >= queue.length) return fertig();
     const k = queue[i], v = k.v;
-    const richtung = /[+=→]/.test(v.it) ? 'it' : wahl === 'gemischt' ? (Math.random() < 0.5 ? 'it' : 'de') : wahl;      /* Sprache der Frage */
+    const richtung = /[+=→]/.test(v.it) ? 'it' : frageFremd() ? 'it' : 'de';      /* Sprache der Frage */
     const frageIt = richtung === 'it';
     const f = itFeld({ label: frageIt ? 'Deutsche Übersetzung' : 'Italienisch', klasse: 'gap breit', size: 22, lang: frageIt ? 'de' : 'it' });
     const fb = h('div', { class: 'feedback', role: 'status', 'aria-live': 'polite' });
@@ -3925,6 +3979,7 @@ async function vokUeben(q) {
     wrap.replaceChildren(head,
       h('div', { class: 'runner-head' }, h('strong', null, `Karte ${Math.min(i + 1, summe)} von ${summe}`), thema ? h('span', { class: 'small' }, lektName(thema)) : null, k.retry ? h('span', { class: 'small' }, 'noch einmal') : null),
       h('div', { class: 'bar' }, h('span', { style: `width:${(Math.min(i, summe) / summe) * 100}%` })),
+      richtungFeld(() => { if (!geprueft) step(); }),
       h('div', { class: 'ex' },
         h('p', { class: 'ex-frage' }, frageIt ? 'Was heißt das auf Deutsch?' : 'Wie sagt man das auf Italienisch?'),
         h('p', { class: 'vok-itage', lang: frageIt ? 'it' : 'de' }, frageIt ? v.it : v.de),
@@ -4091,14 +4146,14 @@ function elternPage() {
   const eig = h('input', { type: 'checkbox', checked: prog.eltern.eigene !== false, id: 'e-eig' });
   const schwer = h('input', { type: 'checkbox', checked: false, id: 'e-schwer' });
   const nr = (prog.eltern.schwer || []).length;
-  const modus = h('select', { id: 'e-modus', 'aria-label': 'Art der Abfrage' }, MODI.map(([v, n]) => h('option', { value: v, selected: (prog.eltern.modus || 'de') === v }, n)));
+  const modus = h('select', { id: 'e-modus', 'aria-label': 'Art der Abfrage' }, MODI.map(([v, n]) => h('option', { value: v, selected: richtungWahl() === v }, n)));
   const anzahl = h('select', { id: 'e-n', 'aria-label': 'Anzahl der Karten' }, [[10, '10 Karten'], [20, '20 Karten'], [0, 'alle Karten']].map(([v, n]) => h('option', { value: v, selected: (prog.eltern.n ?? 10) === v }, n)));
   const wahl = h('div', { class: 'checks' }, verf.map(t => {
     const cb = h('input', { type: 'checkbox', checked: gew.has(t.id), onchange: () => { if (cb.checked) gew.add(t.id); else gew.delete(t.id); } });
     return h('label', null, cb, h('span', null, `${t.label}: ${t.titel} `, h('span', { class: 'small' }, `(${(t.karten || []).length} Karten)`)));
   }));
   const start = () => {
-    prog.eltern.kapitel = [...gew]; prog.eltern.eigene = eig.checked; prog.eltern.modus = modus.value; prog.eltern.n = +anzahl.value; saveProg();
+    prog.eltern.kapitel = [...gew]; prog.eltern.eigene = eig.checked; prog.einst.vokRichtung = modus.value; prog.eltern.n = +anzahl.value; saveProg();
     location.hash = '#/eltern/abfrage?k=' + [...gew].join(',') + '&eig=' + (eig.checked ? 1 : 0) + '&m=' + modus.value + '&n=' + anzahl.value + (schwer.checked ? '&schwer=1' : '');
   };
   app.append(h('p', { class: 'crumb' }, h('a', { href: '#/' }, '← Zurück zum Lernpfad')),
@@ -4131,7 +4186,7 @@ function elternPage() {
 function elternAbfrage(q) {
   document.title = 'Abfragen – Italienisch-Lernpfad';
   const ids = (q.get('k') || '').split(',').filter(id => BY[id] && verfuegbar(BY[id]));
-  const modus = q.get('m') || 'de';
+  const modus = q.get('m') || richtungWahl();
   let n = +(q.get('n') || 10);
   let alle = elternKarten(ids, q.get('eig') !== '0', q.get('schwer') === '1');
   const head = h('p', { class: 'crumb' }, h('a', { href: '#/eltern' }, '← Lernpartner:in'));

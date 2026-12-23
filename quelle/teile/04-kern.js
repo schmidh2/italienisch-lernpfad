@@ -255,6 +255,37 @@ function itFeld(opt) {
   return { inp, leiste: sonderleiste(inp) };
 }
 
+/* Zwei Karten sind zu ähnlich, wenn Wort oder eine deutsche Bedeutung übereinstimmen. */
+const teile = de => de.replace(/\([^)]*\)/g, ' ').split(/[,;]|\s\/\s/).map(x => grundform(x)).filter(Boolean);
+const verwechselbar = (a, b) => grundform(a.it) === grundform(b.it) || teile(a.de).some(x => teile(b.de).includes(x));
+
+/* Übersetzungsrichtung für alle Übungen. Gespeichert ist die Sprache der Frage: 'it' (Italienisch → Deutsch), 'de' (Deutsch → Italienisch) oder 'gemischt'. */
+const richtungWahl = () => prog.einst.vokRichtung || 'gemischt';
+const frageFremd = () => { const w = richtungWahl(); return w === 'gemischt' ? Math.random() < 0.5 : w === 'it'; };
+const RICHTUNGEN = [['gemischt', 'gemischt'], ['it', 'nur Italienisch → Deutsch'], ['de', 'nur Deutsch → Italienisch']];
+function richtungFeld(nachher) {
+  return h('div', { class: 'optionen' }, h('label', null, 'Übersetzen: ', h('select', { onchange: e => { prog.einst.vokRichtung = e.target.value; saveProg(); if (nachher) nachher(); } },
+    RICHTUNGEN.map(([v, n]) => h('option', { value: v, selected: richtungWahl() === v }, n)))));
+}
+
+/* Übersetzungsaufgaben aus den Wörtern des Kapitels. Die falschen Antworten sind möglichst von derselben Art (Wort oder Satz). */
+function uebersetzAufgaben(t, anzahl) {
+  const karten = shuffle((t.karten || []).map(k => ({ it: k[0], de: k[1] })));
+  const satz = k => /[.!?…]$/.test(k.it), woerter = k => k.it.split(' ').length;
+  const out = [];
+  for (const k of karten) {
+    if (out.length >= anzahl) break;
+    const nah = shuffle(karten).sort((a, b) => (satz(a) !== satz(k)) - (satz(b) !== satz(k)) || Math.min(3, Math.abs(woerter(a) - woerter(k))) - Math.min(3, Math.abs(woerter(b) - woerter(k))));
+    const gewaehlt = [k];
+    for (const x of nah) { if (gewaehlt.length >= 4) break; if (!gewaehlt.some(y => verwechselbar(x, y))) gewaehlt.push(x); }
+    if (gewaehlt.length < 4) continue;
+    const fremd = frageFremd();
+    const ex = A(fremd ? 'Was heißt das auf Deutsch?' : 'Wie sagt man das auf Italienisch?', gewaehlt.map(x => fremd ? x.de : x.it), 0, k.it + ' = ' + k.de);
+    out.push(Object.assign(ex, { zeige: fremd ? k.it : k.de, zeigeLang: fremd ? 'it' : 'de', optLang: fremd ? 'de' : 'it' }));
+  }
+  return out;
+}
+
 function view(fn) {
   if (cleanup) { cleanup(); cleanup = null; }
   if (hatSynth) { try { speechSynthesis.cancel(); } catch (e) {} }

@@ -22,14 +22,14 @@ function elternPage() {
   const eig = h('input', { type: 'checkbox', checked: prog.eltern.eigene !== false, id: 'e-eig' });
   const schwer = h('input', { type: 'checkbox', checked: false, id: 'e-schwer' });
   const nr = (prog.eltern.schwer || []).length;
-  const modus = h('select', { id: 'e-modus', 'aria-label': 'Art der Abfrage' }, MODI.map(([v, n]) => h('option', { value: v, selected: (prog.eltern.modus || 'de') === v }, n)));
+  const modus = h('select', { id: 'e-modus', 'aria-label': 'Art der Abfrage' }, MODI.map(([v, n]) => h('option', { value: v, selected: richtungWahl() === v }, n)));
   const anzahl = h('select', { id: 'e-n', 'aria-label': 'Anzahl der Karten' }, [[10, '10 Karten'], [20, '20 Karten'], [0, 'alle Karten']].map(([v, n]) => h('option', { value: v, selected: (prog.eltern.n ?? 10) === v }, n)));
   const wahl = h('div', { class: 'checks' }, verf.map(t => {
     const cb = h('input', { type: 'checkbox', checked: gew.has(t.id), onchange: () => { if (cb.checked) gew.add(t.id); else gew.delete(t.id); } });
     return h('label', null, cb, h('span', null, `${t.label}: ${t.titel} `, h('span', { class: 'small' }, `(${(t.karten || []).length} Karten)`)));
   }));
   const start = () => {
-    prog.eltern.kapitel = [...gew]; prog.eltern.eigene = eig.checked; prog.eltern.modus = modus.value; prog.eltern.n = +anzahl.value; saveProg();
+    prog.eltern.kapitel = [...gew]; prog.eltern.eigene = eig.checked; prog.einst.vokRichtung = modus.value; prog.eltern.n = +anzahl.value; saveProg();
     location.hash = '#/eltern/abfrage?k=' + [...gew].join(',') + '&eig=' + (eig.checked ? 1 : 0) + '&m=' + modus.value + '&n=' + anzahl.value + (schwer.checked ? '&schwer=1' : '');
   };
   app.append(h('p', { class: 'crumb' }, h('a', { href: '#/' }, '← Zurück zum Lernpfad')),
@@ -62,7 +62,7 @@ function elternPage() {
 function elternAbfrage(q) {
   document.title = 'Abfragen – Italienisch-Lernpfad';
   const ids = (q.get('k') || '').split(',').filter(id => BY[id] && verfuegbar(BY[id]));
-  const modus = q.get('m') || 'de';
+  const modus = q.get('m') || richtungWahl();
   let n = +(q.get('n') || 10);
   let alle = elternKarten(ids, q.get('eig') !== '0', q.get('schwer') === '1');
   const head = h('p', { class: 'crumb' }, h('a', { href: '#/eltern' }, '← Lernpartner:in'));

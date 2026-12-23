@@ -125,9 +125,10 @@ function spielLaeuft(t, wrap, bis) {
     gen++;
     buehne.replaceChildren(
       h('p', null, 'Wähle ein Spiel. Du kannst jederzeit wechseln, solange die Zeit läuft.'),
+      richtungFeld(),
       h('div', { class: 'spiel-menue' },
         h('button', { type: 'button', class: 'opt spiel-wahl', onclick: memory }, h('strong', null, '🃏 Paare finden'), h('span', { class: 'small' }, 'Finde die Paare: italienisches Wort und deutsche Bedeutung.')),
-        h('button', { type: 'button', class: 'opt spiel-wahl', onclick: blitz }, h('strong', null, '⚡ Blitz'), h('span', { class: 'small' }, 'Wähle schnell die richtige Übersetzung, hin und zurück.')),
+        h('button', { type: 'button', class: 'opt spiel-wahl', onclick: blitz }, h('strong', null, '⚡ Blitz'), h('span', { class: 'small' }, 'Wähle schnell die richtige Übersetzung in deiner Richtung.')),
         h('button', { type: 'button', class: 'opt spiel-wahl', disabled: ballonKand.length < 4, onclick: ballon }, h('strong', null, '🎈 Ballon-Rätsel'), h('span', { class: 'small' }, 'Rate Wort oder Wendung Buchstabe für Buchstabe. Sechs Fehler und die Ballons sind weg.')),
         h('button', { type: 'button', class: 'opt spiel-wahl', onclick: wahrfalsch }, h('strong', null, '✅ Vero o falso?'), h('span', { class: 'small' }, 'Stimmt die Übersetzung? Entscheide schnell.')),
         h('button', { type: 'button', class: 'opt spiel-wahl', disabled: !TTS.bereit, onclick: hoerBlitz }, h('strong', null, '🎧 Hör-Blitz'), h('span', { class: 'small' }, TTS.bereit ? 'Hör das italienische Wort oder den Satz und wähle die Bedeutung.' : 'Dafür braucht dein Gerät eine italienische Stimme (siehe „Vorlesen einstellen“).')),
@@ -181,7 +182,7 @@ function spielLaeuft(t, wrap, bis) {
     const box = h('div');
     function frage() {
       const k = paare[Math.floor(Math.random() * paare.length)];
-      const hin = Math.random() < 0.5;                 /* hin: Italienisch zeigen, Deutsch wählen */
+      const hin = frageFremd();                 /* hin: Italienisch zeigen, Deutsch wählen */
       const zeigt = hin ? k.it : k.de, soll = hin ? k.de : k.it;
       const falsch = []; for (const p of shuffle(paare)) { const x = hin ? p.de : p.it; if (x !== soll && !falsch.includes(x)) falsch.push(x); if (falsch.length === 3) break; }
       const opt = shuffle([soll, ...falsch]);

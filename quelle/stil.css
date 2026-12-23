@@ -420,3 +420,4 @@
   .ipadtipp{margin:0 0 14px;font-size:.9rem;line-height:1.45;color:var(--ink-soft)}
   .ipadtipp strong{color:var(--ink)}
   @media print{.ipadtipp{display:none}}
+  .zeige{font-size:1.25rem;font-weight:600;text-align:center;margin:10px 0 14px;padding:12px 14px;border-radius:10px;background:var(--soft)}

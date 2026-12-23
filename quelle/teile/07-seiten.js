@@ -110,7 +110,8 @@ function themaPage(id) {
     const n = Math.min(RUNDE, t.pool.length);
     wrap.append(h('section', { class: 'abschnitt' }, h('h2', null, 'Jetzt bist du dran'),
       begleiter(BEGLEITER_TIPPS[hashStr(id) % BEGLEITER_TIPPS.length]),
-      h('p', null, `${n} Aufgaben aus einem Vorrat von ${t.pool.length}, jedes Mal neu gemischt. Ab 70 % hast du das Kapitel geschafft.`),
+      h('p', null, `${n} Aufgaben aus einem Vorrat von ${t.pool.length} (darunter Übersetzungen aus den Wörtern des Kapitels), jedes Mal neu gemischt. Ab 70 % hast du das Kapitel geschafft.`),
+      richtungFeld(),
       h('div', { class: 'btnrow' },
         h('a', { class: 'btn', href: '#/ueben/' + id }, p ? 'Nochmal üben' : 'Üben starten'),
         h('a', { class: 'btn sec', href: '#/eltern/abfrage?k=' + id }, 'Zu zweit abfragen'))));
@@ -133,7 +134,8 @@ async function ueben(id) {
   /* Aufgaben mit Ton nur, wenn eine lokale italienische Stimme da ist */
   const vorrat = t.pool.filter(ex => !ex.audio || TTS.bereit);
   const ohneTon = vorrat.length < t.pool.length;
-  const tasks = shuffle(vorrat).slice(0, Math.min(RUNDE, vorrat.length)).map(ex => ({ tid: id, ex }));
+  const uebers = uebersetzAufgaben(t, 4);
+  const tasks = shuffle(shuffle(vorrat).slice(0, Math.min(RUNDE, vorrat.length) - uebers.length).concat(uebers)).map(ex => ({ tid: id, ex }));
   const head = h('div', null, h('h1', { class: 'sr' }, 'Üben: ' + t.titel), h('p', { class: 'crumb' }, h('a', { href: '#/thema/' + id }, '← ' + t.titel)));
   if (ohneTon) app.append(h('p', { class: 'hint-box' }, 'Auf diesem Gerät ist keine italienische Stimme installiert, deshalb fehlen die Hör-Aufgaben. Wie du eine Stimme installierst, steht unter „Vorlesen einstellen“ (Link unten auf jeder Seite).'));
   runner(tasks, res => {

@@ -157,6 +157,7 @@ function hoerHilfe(ex) {
 function buildEx(ex) {
   const box = h('div', { class: 'ex' });
   box.append(h('p', { class: 'ex-frage' }, ex.frage));
+  if (ex.zeige) box.append(h('p', { class: 'zeige', lang: ex.zeigeLang }, ex.zeige));
   if (ex.t === 'hoeren') box.append(h('div', { class: 'audio-zeile hv' }, h('p', { class: 'small' }, 'Du kannst so oft hören, wie du willst. Wähle das Tempo: ▶ normal, 🐢 langsamer, 🐢🐢 langsam, 🐢🐢🐢 sehr langsam.'), tempoKnoepfe(ex.zeilen)));
   else if (ex.audio) box.append(h('p', { class: 'audio-zeile' }, tempoKnoepfe(ex.audio)));
   if (ex.audio) box.append(hoerHilfe(ex));
